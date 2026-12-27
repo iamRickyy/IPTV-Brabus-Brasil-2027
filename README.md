@@ -3,6 +3,7 @@
 ## MENU
 
 * :rocket: [Como usar?](#como-usar)
+* :discord: [Discord da Comunidade](#discord)
 * :moneybag: [Doações](#doações)
 
 ---
