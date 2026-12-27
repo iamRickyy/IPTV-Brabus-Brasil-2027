@@ -10,7 +10,7 @@
 
 ## Como usar
 
-Para usar a lista em Players de Navegador/Tv Box/Android TV/PC/Smartphones que contenham acesso via URL, basta cópiar e colar este código abaixo.
+Para usar a lista em Players de Navegador/Tv Box/Android TV/PC/Smartphones que contenham acesso via URL, basta cópiar e colar esta URL abaixo. Caso prefirir a lista em .txt e .m3u os arquivos encontra-se na pasta deste projeto, (Porém a atualização dela não é automática).
 
 ```text
 https://br-canais.brabus.workers.dev/
