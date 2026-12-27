@@ -20,13 +20,13 @@ Recomendamos o uso do app da SaimoTV para melhor experiência e compactibilidade
 
 * LINK: https://saimo-tv.com.br
 
-  ## :speech_balloon: Discord
+## :speech_balloon: Discord
 
 Acesse o discord do projeto, tire suas dúvidas, conheça pessoas, envie suas sugestões de canais.
 
 ![Logo](https://camo.githubusercontent.com/2c17ca9e7814a72fe23d6b482017f77367d8c86c52866461547a32428eaba856/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4a6f696e25323075732532306f6e253230446973636f72642d3538363546323f7374796c653d666f722d7468652d6261646765266c6f676f3d646973636f7264266c6f676f436f6c6f723d7768697465)
 
-  ## :moneybag: Contribuições
+## :moneybag: Contribuições
 
   Se gosta deste projeto, considere fazer uma pequena doação, algumas funções para manter ativas custam dinheiro.
 
