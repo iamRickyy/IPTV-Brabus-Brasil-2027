@@ -17,7 +17,7 @@ Para usar a lista em Players de Navegador/Tv Box/Android TV/PC/Smartphones que c
 https://br-canais.brabus.workers.dev/
 ```
 
-Recomendamos o uso do app da SaimoTV para melhor experiência e compactibilidade com a Lista. (É grátis).
+* Recomendamos o uso do app da SaimoTV para melhor experiência e compactibilidade com a Lista. Você pode achar os instaladores no site deles e na PlayStore e AppleStore (É grátis).
 
 * LINK: https://saimo-tv.com.br
 
