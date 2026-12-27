@@ -1,6 +1,11 @@
 # IPTV Brabus Brasil 2027
 
--> [Como usar?](https://exemplo.workers.dev/catalogo.txt)
+## MENU
+
+* :rocket: [Como usar?](#como-usar)
+* [Doações](#doações)
+
+---
 
 ```text
 https://br-canais.brabus.workers.dev/
