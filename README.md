@@ -4,7 +4,7 @@
 
 * :rocket: [Como usar?](#como-usar)
 * :speech_balloon: [Discord da Comunidade](#discord)
-* :moneybag: [Doações](#doações)
+* :moneybag: [Doações / PIX](#doações)
 
 ---
 
