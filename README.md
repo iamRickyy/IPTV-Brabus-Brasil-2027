@@ -10,10 +10,14 @@
 
 ## Como usar
 
-Para usar a lista em aplicativos que contenham acesso via link basta cópiar e colar este código abaixo.
+Para usar a lista em Players de Navegador/Tv Box/Android TV/PC/Smartphones que contenham acesso via URL, basta cópiar e colar este código abaixo.
 
 ```text
 https://br-canais.brabus.workers.dev/
 ```
+
+Recomendamos o uso do app da SaimoTV para melhor experiência e compactibilidade com a Lista. (É grátis).
+
+* LINK: (#https://saimo-tv.com.br)
 
 ⚠️ Atenção: Todos os links de streams disponibilizados nas listas foram obtidos da internet. A comunidade apenas os organiza, disponibiliza e compartilha. Não possuímos qualquer servidor, nem transmitimos ou reemitimos qualquer tipo de sinal.
