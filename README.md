@@ -1,2 +1,4 @@
-# IPTV-Brabus-Brasil-2027
-Lista IPTV Brasil 2027
+# IPTV Brabus Brasil 2027
+
+
+⚠️ Atenção: Todos os links de streams disponibilizados nas listas foram obtidos da internet. A comunidade apenas os organiza, disponibiliza e compartilha. Não possuímos qualquer servidor, nem transmitimos ou reemitimos qualquer tipo de sinal.
