@@ -3,7 +3,7 @@
 ## MENU
 
 * :rocket: [Como usar?](#como-usar)
-* [Doações](#doações)
+* :moneybag: [Doações](#doações)
 
 ---
 
