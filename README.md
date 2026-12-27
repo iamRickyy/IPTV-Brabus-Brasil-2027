@@ -7,6 +7,10 @@
 
 ---
 
+## Como usar
+
+Para usar a lista em aplicativos que contenham acesso via link basta cópiar e colar este código abaixo.
+
 ```text
 https://br-canais.brabus.workers.dev/
 ```
