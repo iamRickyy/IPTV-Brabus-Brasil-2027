@@ -1,5 +1,7 @@
 # IPTV Brabus Brasil 2027
 
+-> [Como usar?](https://exemplo.workers.dev/catalogo.txt)
+
 ```text
 https://br-canais.brabus.workers.dev/
 ```
