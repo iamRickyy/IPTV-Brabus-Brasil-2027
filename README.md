@@ -5,7 +5,7 @@
 * :rocket: [Como usar?](#como-usar)
 * :speech_balloon: [Discord da Comunidade](#discord)
 * :moneybag: [Doações / PIX](#contribuições)
-* :scales: [Legal](#legal)
+* ⚖️ [Legal](#legal)
 
 ---
 
@@ -41,6 +41,6 @@ Acesse o discord do projeto, tire suas dúvidas, conheça pessoas, envie suas su
 
   ---
 
-  ## :scales: Legal
+  ## ⚖️ Legal
 
 ⚠️ Atenção: Todos os links de streams disponibilizados nas listas foram obtidos da internet. A comunidade apenas os organiza, disponibiliza e compartilha. Não possuímos qualquer servidor, nem transmitimos ou reemitimos qualquer tipo de sinal.
