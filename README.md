@@ -20,4 +20,14 @@ Recomendamos o uso do app da SaimoTV para melhor experiência e compactibilidade
 
 * LINK: https://saimo-tv.com.br
 
+  ## Discord
+
+  ## Contribuições
+
+  Se gosta deste projeto, considere fazer uma pequena doação, algumas funções para manter ativas custam dinheiro.
+
+  ```text
+  https://br-canais.brabus.workers.dev/
+  ```
+
 ⚠️ Atenção: Todos os links de streams disponibilizados nas listas foram obtidos da internet. A comunidade apenas os organiza, disponibiliza e compartilha. Não possuímos qualquer servidor, nem transmitimos ou reemitimos qualquer tipo de sinal.
