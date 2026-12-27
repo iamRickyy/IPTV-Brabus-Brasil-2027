@@ -9,7 +9,7 @@
 
 ---
 
-## :rocket: Como usar
+## Como usar
 
 Para usar a lista em Players de Navegador/Tv Box/Android TV/PC/Smartphones que contenham acesso via URL, basta cópiar e colar esta URL abaixo. Caso prefirir a lista em .txt e .m3u os arquivos encontram-se na pasta deste projeto, (Porém a atualização dela não é automática).
 
@@ -24,7 +24,7 @@ Recomendamos o uso do app da SaimoTV para melhor experiência e compactibilidade
 
   
 
-## :speech_balloon: Discord
+## Discord
 
 Acesse o discord do projeto, tire suas dúvidas, conheça pessoas, envie suas sugestões de canais.
 
@@ -34,7 +34,7 @@ Acesse o discord do projeto, tire suas dúvidas, conheça pessoas, envie suas su
 
 
 
-## :moneybag: Contribuições
+## Contribuições
 
   Se gosta deste projeto, considere fazer uma pequena doação, algumas funções para manter ativas custam dinheiro.
 
@@ -45,6 +45,6 @@ Acesse o discord do projeto, tire suas dúvidas, conheça pessoas, envie suas su
 
   
 
-  ## ⚖️ Legal
+  ## Legal
 
 ⚠️ Atenção: Todos os links de streams disponibilizados nas listas foram obtidos da internet. A comunidade apenas os organiza, disponibiliza e compartilha. Não possuímos qualquer servidor, nem transmitimos ou reemitimos qualquer tipo de sinal.
