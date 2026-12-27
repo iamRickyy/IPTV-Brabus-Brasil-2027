@@ -8,7 +8,7 @@
 
 ---
 
-## Como usar
+## :rocket: Como usar
 
 Para usar a lista em Players de Navegador/Tv Box/Android TV/PC/Smartphones que contenham acesso via URL, basta cópiar e colar esta URL abaixo. Caso prefirir a lista em .txt e .m3u os arquivos encontra-se na pasta deste projeto, (Porém a atualização dela não é automática).
 
@@ -22,12 +22,12 @@ Recomendamos o uso do app da SaimoTV para melhor experiência e compactibilidade
 
   ## Discord
 
-  ## Contribuições
+  ## :moneybag: Contribuições
 
   Se gosta deste projeto, considere fazer uma pequena doação, algumas funções para manter ativas custam dinheiro.
 
   ```text
-  https://br-canais.brabus.workers.dev/
+  0d97d1e2-881a-41f1-9018-ec32bac01b8e
   ```
 
 ⚠️ Atenção: Todos os links de streams disponibilizados nas listas foram obtidos da internet. A comunidade apenas os organiza, disponibiliza e compartilha. Não possuímos qualquer servidor, nem transmitimos ou reemitimos qualquer tipo de sinal.
