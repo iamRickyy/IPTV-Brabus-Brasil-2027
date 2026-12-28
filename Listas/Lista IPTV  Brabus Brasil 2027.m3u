@@ -1,5 +1,23 @@
 #EXTM3U
 
+#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/ae.png",Animes 24H
+https://live.lixe.net/hls/g3/ANIME%20TV%20TV/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/ae.png",24H Dragon Ball
+https://live.lixe.net/hls/g3/Dragon%20Ball%20TV/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/ae.png",24H Dragon Ball Super
+https://live.lixe.net/hls/g3/Dragon%20Ball%20Super%20TV/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/ae.png",24H Dragon Ball Z
+https://live.lixe.net/hls/g3/Dragon%20Ball%20Z%20TV/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/ae.png",AWTV
+https://awtv.nuvemplay.live/hls/stream.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/ae.png",AdultSwin
+https://live.lixe.net/hls/g4/Adult%20Swim%20TV/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/ae.png",A&E HD
 https://live.lixe.net/hls/g3/A%26E%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/ae.png",A&E HD²
