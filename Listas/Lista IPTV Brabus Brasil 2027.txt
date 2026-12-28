@@ -12,6 +12,13 @@ https://live.lixe.net/hls/g3/Dragon%20Ball%20Super%20TV/index.m3u8
 #EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/ae.png",24H Dragon Ball Z
 https://live.lixe.net/hls/g3/Dragon%20Ball%20Z%20TV/index.m3u8
 
+#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/ae.png",Pluto TV Cine Terror
+https://jmp2.uk/plu-5f12111c9e6c2c00078ef3bb.m3u8
+#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/ae.png",Pluto TV Filmes Aventura
+https://jmp2.uk/plu-66c79a4262e5510008ff68a5.m3u8
+#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/ae.png",Pluto TV Cine Família
+https://jmp2.uk/plu-5f171f032cd22e0007f17f3d.m3u8
+
 #EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/ae.png",AWTV
 https://awtv.nuvemplay.live/hls/stream.m3u8
 
